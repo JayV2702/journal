@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Seal your letter (keep this file private)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --desk: #2b2420; --paper: #fbf7ee; --paper-edge: #efe6d2; --ink: #2a2b36; --ink-soft: #66646b;
+    --ok: #a9c49a; --bad: #e8a594;
+    --font-letter: 'EB Garamond', Georgia, 'Times New Roman', serif;
+    --font-hand: 'Pinyon Script', 'Snell Roundhand', cursive;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--desk); color: var(--paper); font-family: var(--font-letter); font-size: 19px; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-weight: 400; font-size: clamp(32px, 6vw, 44px); line-height: 1.1; margin: 0 0 16px; }
+  h2 { font-weight: 400; font-size: 26px; margin: 48px 0 12px; }
+  .warn { border-left: 3px solid #c98b5a; padding: 6px 0 6px 16px; font-style: italic; color: var(--paper-edge); }
+  button { cursor: pointer; font: 500 18px var(--font-letter); padding: 12px 28px; border: 0; border-radius: 999px; background: var(--paper-edge); color: var(--desk); }
+  button:disabled { opacity: 0.7; cursor: wait; }
+  #report p { margin: 6px 0; }
+  .ok { color: var(--ok); } .bad { color: var(--bad); } .note { color: #d6cbb3; }
+  textarea { width: 100%; min-height: 180px; margin: 8px 0 12px; padding: 12px; border-radius: 8px;
+             font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace; word-break: break-all;
+             background: rgba(251,247,238,0.06); color: var(--paper); border: 1px solid rgba(239,230,210,0.3); }
+  .preview { background: var(--paper); color: var(--ink); padding: clamp(24px, 6vw, 64px); border-radius: 3px; line-height: 1.75; }
+  .preview .date { text-align: right; font-style: italic; color: var(--ink-soft); margin: 0 0 2em; }
+  .preview .greeting { font-style: italic; font-size: 1.3em; margin: 0 0 1.2em; }
+  .preview p { margin: 0 0 1.1em; }
+  .preview .closing { margin-top: 2em; font-style: italic; margin-bottom: 0; }
+  .preview .signature { font-family: var(--font-hand); font-size: 2em; margin: 0; }
+  .preview .ps { margin-top: 2em; font-size: 0.92em; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+
+<!-- ======================================================================
+     YOUR LETTER — type it between the <script> lines below
+     Rules:
+     • Leave one empty line between paragraphs.
+     • Type normally: apostrophes, quotation marks and dashes are all fine.
+     • The only thing you can't type is the word script inside < and >.
+     • To leave out the date or the P.S., delete the text between its two lines.
+     • After saving, refresh this page in your browser before you click Seal.
+     ====================================================================== -->
+
+<!-- 1. DATE -->
+<script type="text/plain" id="letter-date">
+14 December 2026
+</script>
+
+<!-- 2. GREETING -->
+<script type="text/plain" id="letter-greeting">
+My beloved Ariba,
+</script>
+
+<!-- 3. THE LETTER ITSELF (your 924 words go here) -->
+<script type="text/plain" id="letter-body">
+There’s no particular reason, or occasion to write this. I am just writing what I feel and wanted to express out my feelings. I believe words can’t do justice to what I feel honestly, because there’s a depth to it, I believe will be only for me to understand, in conveying them through these words, I hope you feel what I feel, not because of these words, but because of our love. I have this habit of adding commas a lot, and I don’t like splitting sentences that easily, have you noticed?
+I believe that love brings out the best in us, and helps us grow. I have told you this before and I can see it unfold in many ways. I find it beautiful and I cherish you so deeply, I am rejoicing to our memories as I write this. I remember the night of Equinox, when we caught the auto from Jayanagar, with me still in socks and it is drizzling; we are annoyed at how the autowala refused to get to us and demanded that we come to his location, all while he himself angrily comes to the pickup point we had initially entered. Well, this detail was not really worth mentioning for what I am trying to convey, but I find these moments beautiful because as we experienced this annoyance, our hands were held tightly together. I believe you too shall smile thinking of this. I have a subtle smile, and I feel shy admitting it so myself. As we sat in the auto, you started to experiment with the concealer and started to apply it on me. I cherish it so much, I love so many aspects of that but I won’t get into it here, otherwise we would never reach the point I want to arrive at. I do feel a sense of immense satisfaction now that I remember it though. I love you! It was somewhere in the midst of all these activities that you chose to seriously guide me and “advise” me on how I ought to take onus of my finances and try to see the problems with my current approach to dealing with my family, and all the adjacent aspects. You were equal amounts stern, and equal amounts caring. It was a mix so gracious that I can’t describe how divine it was. The word divine does a lot of heavy lifting here, yet I assure you, it is nothing short of that. It is really special to me you yanked me out of my rigid mindset to show me the bigger picture. You have even texted me extensively about this topic and given your all into trying to see how it is harming me in the long run. 
+Now I just looked away from the screen and am resuming to type now, I just cherished the vision of you, worried, frowning with your eyebrows clenched tight melding into each other while your eyes continue to remain soft, with a subtle yet effervescent glimmer. That expression of yours, filled with worry and care, there’s nothing more nurturing than that. You hold me so dearly, and I can see my entire life healing in those beautiful expressions of yours. 
+It isn’t just about your divine guidance, and of course this is just an example, there have been several such instances. You can see me change, and I am very much going to take strides in amending my ways. You know very well, I am becoming more fiscally prudent. Besides this, I also wanted to iterate how supportive you have been through all this. Your mind is beautiful I constantly wonder about it and admire your thought process. When you talk about your stance on different topics, all of it is so enchanting, but nonetheless, I digress. You cheer me on, your blessings are immensely valuable to me. You make me love myself more. You caress my skin, trying to protect it from any problems. I apply aloe vera gel. The way you dab Vaseline over my eyelids, you have no idea how much it elevates my soul. You are wondrously magical with these little gestures, you leave a mark on my soul, and I crave to melt into yours ever more so than before…
+I adore so many facets of yours that perhaps even this much exposition can’t do justice. The present is really harsh on us. Especially for you, given your family situation at the moment. I am always thinking of you, and all of this will be worth it. I have been meaning to express these thoughts, however due to time constraints imposed by your parents and the general lack of access to any device has made it difficult. We yearn for each other so deeply, and this separation is just the beginning of a difficult phase. However, a few months down the line, the tables will turn in our favour. And I say ‘difficult’ with a smile on my face. It is beautiful with you, no matter what. Your smile, it is the birthing of purpose. I see in your smile a world that has me smiling endlessly. Your unapologetic and bold personality, the way you carry yourself, your playful side that I am blessed to be acquainted with, your obsession with makeup and fashion sense, just to name a few aspects that are lifting my heart into the high ends of bliss. 
+It is deeply satisfying, this moment. I love you meri jaan.
+</script>
+
+<!-- 4. CLOSING -->
+<script type="text/plain" id="letter-closing">
+Yours lovingly,
+</script>
+
+<!-- 5. SIGNATURE (shown in handwriting) -->
+<script type="text/plain" id="letter-signature">
+Kushal Varma J V
+</script>
+
+<!-- 6. P.S. (optional) -->
+<script type="text/plain" id="letter-ps">
+PS-I will always be there for you!
+</script>
+
+<!-- ===================== END OF YOUR LETTER ===================== -->
+
+<main>
+  <h1>Seal your letter</h1>
+  <p class="warn">Keep this file on your computer. Never upload it to GitHub, because it contains your letter and the password.</p>
+  <p>Click the button to scramble your letter with the password. Then copy the result into <strong>index.html</strong>.</p>
+  <button type="button" id="seal-btn">Seal the letter</button>
+  <div id="report"></div>
+
+  <section id="output" hidden>
+    <h2>Your sealed letter</h2>
+    <p class="note">Copy all of this and paste it into index.html in place of PASTE-YOUR-SEALED-LETTER-HERE.</p>
+    <textarea id="out" readonly></textarea>
+    <button type="button" id="copy">Copy</button>
+    <span id="copy-msg" class="note"></span>
+
+    <h2>Preview</h2>
+    <p class="note">Check that the paragraphs break where you want them.</p>
+    <div class="preview" id="preview"></div>
+  </section>
+</main>
+
+<script>
+/* ===== DATA — edit only this block ===== */
+const DATA = {
+  password:   "greenchillies",  // the password your reader will type
+  iterations: 600000            // how hard the lock is to force. Leave as it is.
+};
+/* ===== END OF DATA ===== */
+
+const PLACEHOLDERS = ["[name]", "Type your first paragraph", "This is the second paragraph", "Keep going in the same way", "Your name"];
+const $ = id => document.getElementById(id);
+const enc = new TextEncoder();
+
+function readBlock(id) {
+  const el = $(id);
+  if (!el) return "";
+  return el.textContent.replace(/\r/g, "").split("\n").map(l => l.trim()).join("\n").trim();
+}
+function toB64(bytes) {
+  let s = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+function fromB64(b) {
+  const s = atob(b), out = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i);
+  return out;
+}
+async function deriveKey(password, salt, iterations) {
+  const base = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({ name: "PBKDF2", salt: salt, iterations: iterations, hash: "SHA-256" },
+                                 base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+}
+async function sealIt(text, password) {
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const key = await deriveKey(password, salt, DATA.iterations);
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, enc.encode(text)));
+  return ["v1", DATA.iterations, toB64(salt), toB64(iv), toB64(ct)].join(".");
+}
+async function unsealIt(sealed, password) {
+  const p = sealed.split(".");
+  const key = await deriveKey(password, fromB64(p[2]), parseInt(p[1], 10));
+  const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: fromB64(p[3]) }, key, fromB64(p[4]));
+  return new TextDecoder().decode(plain);
+}
+
+function report(lines) {
+  const box = $("report");
+  box.textContent = "";
+  lines.forEach(([cls, text]) => {
+    const p = document.createElement("p");
+    p.className = cls;
+    p.textContent = text;
+    box.appendChild(p);
+  });
+}
+function addLines(el, text) {
+  String(text).split("\n").forEach((line, i) => {
+    if (i) el.appendChild(document.createElement("br"));
+    el.appendChild(document.createTextNode(line));
+  });
+}
+function addPara(parent, cls, text) {
+  if (!text) return;
+  const p = document.createElement("p");
+  if (cls) p.className = cls;
+  addLines(p, text);
+  parent.appendChild(p);
+}
+function renderPreview(L) {
+  const box = $("preview");
+  box.textContent = "";
+  addPara(box, "date", L.date);
+  addPara(box, "greeting", L.greeting);
+  L.body.forEach(par => addPara(box, "", par));
+  addPara(box, "closing", L.closing);
+  addPara(box, "signature", L.signature);
+  addPara(box, "ps", L.ps);
+}
+
+$("seal-btn").addEventListener("click", async () => {
+  if (!window.crypto || !crypto.subtle) {
+    report([["bad", "This browser can't seal letters. Open this file in Chrome, Edge, Firefox or Safari."]]);
+    return;
+  }
+  const password = DATA.password.trim();
+  if (!password) { report([["bad", "The password in the DATA block is empty."]]); return; }
+
+  const letter = {
+    v: 1,
+    date: readBlock("letter-date"),
+    greeting: readBlock("letter-greeting"),
+    body: readBlock("letter-body").split(/\n{2,}/).map(p => p.trim()).filter(Boolean),
+    closing: readBlock("letter-closing"),
+    signature: readBlock("letter-signature"),
+    ps: readBlock("letter-ps")
+  };
+  if (!letter.body.length) { report([["bad", "The letter is empty. Type it into section 3 of this file, save, and refresh this page."]]); return; }
+
+  const btn = $("seal-btn");
+  btn.disabled = true;
+  btn.textContent = "Sealing…";
+  try {
+    const json = JSON.stringify(letter);
+    const sealed = await sealIt(json, password);
+    const check = await unsealIt(sealed, password);
+    if (check !== json) throw new Error("check failed");
+
+    const words = letter.body.join(" ").split(/\s+/).filter(Boolean).length;
+    const all = [letter.date, letter.greeting, letter.body.join(" "), letter.closing, letter.signature, letter.ps].join(" ");
+    const left = PLACEHOLDERS.filter(t => all.includes(t));
+    const lines = [
+      ["ok", "Sealed and checked: the password opens it."],
+      ["note", "The letter itself has " + words + " words in " + letter.body.length + " paragraphs."]
+    ];
+    if (left.length) lines.push(["bad", "Some placeholder text is still in your letter: " + left.join(", ") + ". Replace it, save, refresh this page and seal again."]);
+    report(lines);
+
+    $("out").value = sealed;
+    $("copy-msg").textContent = "";
+    renderPreview(letter);
+    $("output").hidden = false;
+  } catch (e) {
+    report([["bad", "Something went wrong while sealing. Refresh the page and try again."]]);
+  }
+  btn.disabled = false;
+  btn.textContent = "Seal the letter";
+});
+
+$("copy").addEventListener("click", async () => {
+  const out = $("out"), msg = $("copy-msg");
+  const done = () => { msg.textContent = "  Copied."; };
+  const manual = () => { msg.textContent = "  Click in the box, press Ctrl+A (Cmd+A on Mac), then Ctrl+C (Cmd+C)."; };
+  try { await navigator.clipboard.writeText(out.value); done(); }
+  catch (e) {
+    out.focus(); out.select();
+    try { document.execCommand("copy") ? done() : manual(); } catch (e2) { manual(); }
+  }
+});
+</script>
+</body>
+</html>
